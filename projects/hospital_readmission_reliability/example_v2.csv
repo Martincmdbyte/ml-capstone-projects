@@ -1,0 +1,2 @@
+time_in_hospital,num_lab_procedures,num_procedures,num_medications,number_outpatient,number_emergency,number_inpatient,number_diagnoses,age,admission_type_id,diabetesMed,change,insulin,A1Cresult,discharge_disposition_id,admission_source_id,medical_specialty,diag_1,diag_2,diag_3,max_glu_serum,metformin
+4,32,1,11,1,0,1,7,[60-70),1,Yes,Ch,Steady,>8,1,7,InternalMedicine,428,250.00,401,None,Steady
