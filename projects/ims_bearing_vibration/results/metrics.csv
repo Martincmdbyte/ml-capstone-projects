@@ -1,0 +1,3 @@
+method,threshold,first_24h_snapshots,first_24h_exceedances,first_24h_exceedance_rate,first_sustained_alarm_hours,hours_from_alarm_to_final_snapshot
+RMS,1.074562072753908,144,2,0.013888888888888888,343.95944444444444,729.2930555555556
+FFT,0.6058885834930887,144,31,0.2152777777777778,23.25,1050.0025

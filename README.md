@@ -1,6 +1,17 @@
 # Machine learning capstone projects
 
-Four studies on crop imagery, audio, and housing data. Each project includes Python scripts, setup instructions, and results from its evaluation.
+Eight applied studies with runnable scripts, dataset links and results from held-out evaluations.
+
+## Medical physics, health informatics and ECE
+
+| Project | Main result |
+| --- | --- |
+| [GI organ contouring on radiotherapy MRI](projects/mri_gi_contouring/) | Mean patient Dice ranged from 0.507 for the small bowel to 0.655 for the stomach. |
+| [Hospital readmission within 30 days](projects/hospital_readmission_reliability/) | Gradient boosting flagged 465 of 2,216 early readmissions at a 10% review budget. Logistic regression flagged 463. |
+| [One ECG lead versus twelve](projects/ptbxl_ecg_leads/) | Macro average precision was 0.466 with Lead II and 0.679 with all 12 leads. |
+| [Bearing vibration and ESP32 replay](projects/ims_bearing_vibration/) | Centered RMS and the frequency-band model triggered 729.3 and 1050.0 hours before the final snapshot, respectively. Early threshold crossings were 2 of 144 for RMS and 31 of 144 for the frequency-band model. |
+
+## Agriculture, audio and housing
 
 | Project | Main result |
 | --- | --- |

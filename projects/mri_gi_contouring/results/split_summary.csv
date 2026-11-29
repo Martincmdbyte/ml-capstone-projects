@@ -1,0 +1,4 @@
+split,patients,slices_used
+train,55,7150
+validation,13,1170
+test,17,8528
