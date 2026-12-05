@@ -1,2 +1,0 @@
-method,threshold,first_24h_snapshots,first_24h_exceedances,first_24h_exceedance_rate,first_sustained_alarm_hours,hours_from_alarm_to_final_snapshot
-Smoothed relative RMS,3.0,144,0,0.0,344.12611111111113,729.1263888888889

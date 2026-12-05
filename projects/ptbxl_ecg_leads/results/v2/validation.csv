@@ -1,5 +1,0 @@
-leads,max_leaves,validation_macro_ap
-Lead II,7,0.5463610103411131
-Lead II,15,0.5541627354540659
-All 12 leads,7,0.7260950786164635
-All 12 leads,15,0.7360884010770048

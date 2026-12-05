@@ -4,27 +4,7 @@ This study compares two ways of finding changes in bearing vibration before the 
 
 The [NASA IMS Bearings data](https://data.nasa.gov/dataset/ims-bearings) was collected by the University of Cincinnati Center for Intelligent Maintenance Systems. The model and alarm thresholds are set on early snapshots from test 2. Each run uses its own first 48 snapshots to center and scale the features, which models a short setup period when deploying the detector to a new run. The alarm comparison uses later snapshots from the independent test 3.
 
-## Version 2
-
-Version 2 compares each bearing’s log vibration amplitude with the median across the four sensors at that instant. It learns each channel’s normal range from the first 48 snapshots of its run. An exponentially weighted average smooths past and current readings. The alarm threshold is the larger of three robust scale units and the reference calibration period’s 99th percentile.
-
-| Method | Early threshold crossings (144 snapshots) | Hours from confirmed alarm to final snapshot |
-| --- | --- | --- |
-| RMS | 2 | 729.3 |
-| FFT | 31 | 1050.0 |
-| Smoothed relative RMS | 0 | 729.1 |
-
-Version 2 crossed its threshold on 0 of the first 144 post-warm-up snapshots. Version 1 recorded 2 for RMS and 31 for the frequency-band model. The version 2 alarm arrived ten minutes after the version 1 RMS alarm. Version 2 changes both the score and the alarm threshold, so the difference reflects both choices. Snapshot-level failure onset is unknown, so these data support an alarm-timing comparison only. The ESP32 sketch benchmarks the original single-channel RMS calculation.
-
-Install the base requirements and follow the dataset instructions below, then run these commands from the project folder.
-
-```bash
-python study_v2.py path/to/second-run-snapshots path/to/third-run-snapshots
-```
-
-[Version 2 evaluation results](results/v2/)
-
-## Version 1 results
+## Results
 
 The reference run had 984 snapshots. The held-out run had 6,324 snapshots across 4 channels.
 
@@ -39,7 +19,7 @@ On this run the frequency-band model raised a sustained alarm earlier and crosse
 
 An alarm's lead time is measured from the third consecutive above-threshold snapshot, when the alarm becomes available, to the final recorded snapshot. The first 24 hours after warm-up provide a comparison period for early threshold crossings. The dataset has limited independent runs and offers no labels for each individual snapshot, so the alarm timestamps do not establish when a failure began.
 
-## Run version 1
+## Run it
 
 Use Python 3.11. Download the [NASA archive](https://phm-datasets.s3.amazonaws.com/NASA/4.+Bearings.zip) and unpack it and its inner archives. A [Kaggle copy](https://www.kaggle.com/datasets/vinayak123tyagi/bearing-dataset) is also available. Pass the two directories that directly contain the timestamped text files.
 

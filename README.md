@@ -4,14 +4,12 @@ Eight applied studies with runnable scripts, dataset links and results from held
 
 ## Medical physics, health informatics and ECE
 
-Each study includes its original baseline and a version 2 evaluated on the same held-out data. These comparisons reuse the original test sets.
-
-| Project | Version 2 comparison |
+| Project | Main result |
 | --- | --- |
-| [GI organ contouring on radiotherapy MRI](projects/mri_gi_contouring/#version-2) | Mean Dice across the three organs went from 0.605 to 0.630 on the same 17 patients. |
-| [Hospital readmission within 30 days](projects/hospital_readmission_reliability/#version-2) | At the same 10% review budget, version 2 caught 565 early returns and version 1 caught 465. |
-| [One ECG lead versus twelve](projects/ptbxl_ecg_leads/#version-2) | With 12 leads, macro average precision went from 0.679 to 0.737. |
-| [Bearing vibration and ESP32 replay](projects/ims_bearing_vibration/#version-2) | Version 2 crossed its threshold on 0 of the first 144 post-warm-up snapshots. Version 1 recorded 2 for RMS and 31 for the frequency-band model. |
+| [GI organ contouring on radiotherapy MRI](projects/mri_gi_contouring/) | Mean Dice across three organs was 0.605 on 17 held-out patients. Scores were 0.655 for the stomach, 0.507 for the small bowel, and 0.651 for the large bowel. |
+| [Hospital readmission within 30 days](projects/hospital_readmission_reliability/) | Gradient boosting flagged 465 of 2,216 early readmissions at a 10% review budget. Logistic regression flagged 463. |
+| [One ECG lead versus twelve](projects/ptbxl_ecg_leads/) | Macro average precision was 0.466 with Lead II and 0.679 with all 12 leads. |
+| [Bearing vibration and ESP32 replay](projects/ims_bearing_vibration/) | Centered RMS and the frequency-band model triggered 729.3 and 1050.0 hours before the final snapshot, respectively. Early threshold crossings were 2 of 144 for RMS and 31 of 144 for the frequency-band model. |
 
 ## Agriculture, audio and housing
 

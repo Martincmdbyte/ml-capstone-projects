@@ -1,2 +1,0 @@
-model,average_precision,roc_auc,brier_score,review_slots,readmissions_caught,precision_at_capacity,recall_at_capacity
-CatBoost with discharge and diagnosis fields,0.2444826383824118,0.6795513107119588,0.09355349107776421,1980,565,0.28535353535353536,0.2549638989169675
